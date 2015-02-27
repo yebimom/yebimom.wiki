@@ -34,4 +34,28 @@ $ git pull upstream develop
 2. github에서 자체적으로 제공하는 Pull Request 기능을 이용한다.
 
 ### git flow 사용하기 ###
+
+```
+$ git flow init
+```
+
+```
+(develop)$ git flow feature start SOME_FEATURE_TO_DEVELOP
+
+Switched to a new branch 'feature/SOME_FEATURE_TO_DEVELOP'
+
+Summary of actions:
+- A new branch 'feature/SOME_FEATURE_TO_DEVELOP' was created, based on 'develop'
+- You are now on branch 'feature/SOME_FEATURE_TO_DEVELOP'
+
+Now, start committing on your feature. When done, use:
+
+     git flow feature finish SOME_FEATURE_TO_DEVELOP
+
+(feature/SOME_FEATURE_TO_DEVELOP)$ ...
+```
+
+```
+(feature/SOME_FEATURE_TO_DEVELOP)$ git flow feature finish SOME_FEATURE_TO_DEVELOP
+```
 ![http://nvie.com/img/git-model@2x.png](http://nvie.com/img/git-model@2x.png)
