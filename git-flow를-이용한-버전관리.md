@@ -21,5 +21,17 @@ origin <- USERNAME/yebimom을 가리킨다.
 upstream <- yebimom/yebimom을 가리킨다.
 ```
 
+### 주의할 점 ###
+모든 개발은 반드시 `USERNAME/yebimom` ( `origin` )에서 이루어져야 한다. 즉, `upstream` 레포에서는 절대로 `git push`를 보내면 안된다. 최신 소스를 받아올 때, `git pull upstream develop`으로 소스만 받아오자.
+
+```
+$ git pull upstream develop
+```
+
+만약 소스를 업로드 하고 싶을 때는 2가지 과정을 거쳐야 한다. 
+
+1. `git push origin develop`로 origin repo 에 소스를 올린다.
+2. github에서 자체적으로 제공하는 Pull Request 기능을 이용한다.
+
 ### git flow 사용하기 ###
 ![http://nvie.com/img/git-model@2x.png](http://nvie.com/img/git-model@2x.png)
