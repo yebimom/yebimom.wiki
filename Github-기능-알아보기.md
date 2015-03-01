@@ -88,6 +88,8 @@ target_shas.each do |sha|
 end
 ```
 
+주의하실 점은 두 파일에 대해서 `$ chmod u+x [file name]`을 해주셔야 한다는 겁니다.
+
 Git file lifecycle
 ===
 git은 4가지 상태로 파일을 구분합니다.  
