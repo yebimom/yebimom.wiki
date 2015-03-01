@@ -96,8 +96,8 @@ git은 4가지 상태로 파일을 구분합니다.
 
 1. untracked : `git log`에도 없고 `staged` 상태도 아닌 파일  ( 새로운 파일 ) 
 2. tracked : `git log`에 있는 파일  (`git clone` 또는 `git pull`을 했을 때 파일들의 상태 )
-3. unstaged : staging 파일에 올라가지 않은 수정된 파일 ( `git add`만 된 상태 )   
-4. staged : staging 파일에 올라간 수정된 파일 ( `git commit`된 상태 )   
+3. unstaged : staging 파일에 올라가지 않은 수정된 파일 ( `git add`가 안 된 상태 )   
+4. staged : staging 파일에 올라간 수정된 파일 ( `git add`된 상태 )   
 
 Git commit history 관리 
 ===
