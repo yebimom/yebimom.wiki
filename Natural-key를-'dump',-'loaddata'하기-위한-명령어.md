@@ -11,4 +11,4 @@
 `$ ./manage.py loaddata [apps]/[fixtures]/[fixture name].json`
 
 **특정 모델만 로딩하기**
-`$ ./manage.py dumpdata centers.center --indent=2 --natural-foreign  --natural-primary`
+`$ ./manage.py dumpdata [app].[model] --indent=2 --natural-foreign  --natural-primary`
