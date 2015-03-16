@@ -9,6 +9,7 @@
 
 **Fixture data 로딩하기**  
 `$ ./manage.py loaddata [apps]/[fixtures]/[fixture name].json`
+`$ ./manage.py loaddata [fixture name]`
 
 **특정 모델만 덤프하기**  
 `$ ./manage.py dumpdata [app].[model] --indent=2 --natural-foreign  --natural-primary`
